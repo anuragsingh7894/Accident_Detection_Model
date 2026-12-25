@@ -1,0 +1,14 @@
+ipykernel
+pandas
+numpy
+matplotlib
+scikit-learn
+joblib
+streamlit
+seaborn
+statistics
+pillow
+kaggle
+tensorflow
+keras_tuner
+tensorboard
