@@ -1,0 +1,13 @@
+ipykernel
+pandas
+numpy>=2.0,<2.6
+matplotlib
+scikit-learn
+joblib
+streamlit>=1.69.0
+seaborn
+pillow
+kaggle
+tensorflow==2.22.1
+keras_tuner
+tensorboard
